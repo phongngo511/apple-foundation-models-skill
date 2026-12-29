@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Foundation Models"
+  short_description: "Build and test Foundation Models features in Swift"
+  default_prompt: "Use $apple-foundation-models to review my Swift feature for deployment targets, session isolation and model evaluation."

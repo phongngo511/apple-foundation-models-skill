@@ -1,0 +1,30 @@
+{
+  "name": "apple-foundation-models",
+  "version": "1.0.0",
+  "description": "Design, implement and evaluate Apple Foundation Models features in Swift, from a single on-device session to tool calling and multi-model workflows.",
+  "author": {
+    "name": "phongngo511"
+  },
+  "homepage": "https://github.com/phongngo511/apple-foundation-models-skill",
+  "repository": "https://github.com/phongngo511/apple-foundation-models-skill",
+  "keywords": [
+    "swift",
+    "foundation-models",
+    "apple-intelligence",
+    "ios",
+    "rag",
+    "evaluations"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Apple Foundation Models",
+    "shortDescription": "Implement and evaluate Apple Foundation Models in Swift",
+    "longDescription": "Design, implement and evaluate Apple Foundation Models features in Swift, from a single on-device session to tool calling and multi-model workflows.",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "Review a Foundation Models integration",
+      "Debug a tool loop",
+      "Plan an on-device evaluation"
+    ]
+  }
+}

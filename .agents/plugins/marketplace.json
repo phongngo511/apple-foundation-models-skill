@@ -1,0 +1,20 @@
+{
+  "name": "phongngo511-skills",
+  "interface": {
+    "displayName": "Swift skills by phongngo511"
+  },
+  "plugins": [
+    {
+      "name": "apple-foundation-models",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
