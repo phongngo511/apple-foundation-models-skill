@@ -2,8 +2,6 @@
 
 A Swift development workflow for **Codex** and **Claude Code**. Build an on-device feature for iOS, macOS or another supported Apple platform, then check what it can access, how often it gets the right answer and what it costs to run.
 
-Built by [Phong Ngo](https://github.com/phongngo511). Free to use, modify and distribute under the [MIT license](LICENSE).
-
 [App workflow](skills/apple-foundation-models/references/workflow.md) · [20-topic map](skills/apple-foundation-models/references/coverage.md) · [22 WWDC sessions](skills/apple-foundation-models/references/wwdc.md) · [Apple API index](skills/apple-foundation-models/references/apple-index.md) · [9 Swift examples](skills/apple-foundation-models/examples)
 
 ## Start with one feature
@@ -132,3 +130,7 @@ git diff -- skills/apple-foundation-models/references/apple-index.md
 ```
 
 `--check` returns 0 for a match, 1 for a changed index and 2 on a fetch or format error. A failed refresh leaves the previous file in place. Review added or removed links, add new pages to the source list and check affected examples against the SDK. The index detects changes to linked APIs and metadata. Prose-only changes still need review. The guides are curated separately. Bump both plugin versions together when shipping a new version.
+
+## License
+
+[MIT](LICENSE)
