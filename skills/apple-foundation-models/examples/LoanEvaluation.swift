@@ -36,6 +36,8 @@ struct LoanEvaluationTests {
     @Test(.evaluates(Self.suite))
     func loanDuration() async throws {
         let result = EvaluationContext.current.result
+        try #require(!result.errors.hasFailures)
+        #expect(result.errors.anyInferenceProduced)
         let mean = result.aggregateValue(.mean(of: Self.suite.correct))
         #expect(mean == 1.0)  // Three smoke cases, not a release threshold.
     }

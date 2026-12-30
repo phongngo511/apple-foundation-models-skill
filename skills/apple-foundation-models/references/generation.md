@@ -15,6 +15,17 @@ For a lending policy, ask for the sentence stating the loan duration and the pas
 
 Use the [extraction example](../examples/Extract.swift) with [Evidence.swift](../examples/Evidence.swift). It encodes sources separately, requests optional fields and checks the cited span against the exact retrieved passages. JSON serialization prevents ambiguous formatting. It cannot prevent instruction injection or prove that a quote answers the question.
 
+## Iterate on a failed prompt
+
+Take a model that answers “3 days” to “How long can I borrow a map?” because the policy mentions pickup first. Hold the model, retrieval, schema and sampling constant.
+
+1. Run the original wording on policies with both numbers, pickup only, neither and conflicting loan terms. Record wrong field selection and unsupported answers separately.
+2. Give one app-owned instruction a narrower meaning. “Select the sentence about the time between borrowing and return. A pickup deadline describes a reservation. If no loan rule applies, omit the citation.” Put each question and its labelled data in the prompt.
+3. If ambiguity remains, test a short demonstration in the trusted template. “For a 2-day pickup period and a 7-day loan, select the 7-day loan sentence. For pickup alone, return no evidence.” Use different numbers and ordering in the test set. Check whether the answer copies the example.
+4. Compare on held-out policies and [other languages](localization.md). Keep the shortest variant that improves the intended errors without increasing omissions. Recheck [tokens](context.md) and [injection cases](security.md).
+
+For chat, keep the role and stable task rules in instructions. Use a prompt for each new question. Prefer a fresh session for an unrelated task so previous examples and user preferences cannot silently affect extraction.
+
 ## Choose a schema
 
 Keep stable schemas small. Put disambiguating fields before fields that depend on them. Prefer a constrained enum for a closed taxonomy. For measured amounts, collect the original text, unit and evidence, then parse with trusted locale rules. Use optionals or an explicit unknown case when facts may be absent. Validate correlated fields together.

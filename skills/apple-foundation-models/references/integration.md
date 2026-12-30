@@ -1,5 +1,7 @@
 # Integrating with Swift apps
 
+Follow [ReaderWorkflow.swift](../examples/ReaderWorkflow.swift) for a complete read-only path. The host owns the task and calls `invalidate()` on scope changes. The workflow owns the ticket, rechecks access and publishes an authorized passage or a fallback. See the [app workflow](workflow.md) for UIKit, SwiftUI, AppKit and extensions.
+
 ## Assign a single owner to each decision
 
 | Boundary | Owns | Passes across |

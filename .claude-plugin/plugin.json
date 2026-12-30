@@ -1,7 +1,7 @@
 {
   "name": "apple-foundation-models",
-  "version": "1.0.0",
-  "description": "Design, implement and evaluate Apple Foundation Models features in Swift, from a single on-device session to tool calling and multi-model workflows.",
+  "version": "1.1.0",
+  "description": "Build Apple Foundation Models features in Swift, from on-device prototypes to tested tools, grounded answers, privacy checks and performance traces.",
   "author": {
     "name": "phongngo511"
   },
@@ -14,5 +14,6 @@
     "ios",
     "rag",
     "evaluations"
-  ]
+  ],
+  "license": "MIT"
 }

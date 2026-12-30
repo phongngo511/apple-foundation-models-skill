@@ -81,6 +81,7 @@ class DistributionTests(unittest.TestCase):
             self.assertEqual(manifest["name"], plugin["name"])
             source = plugin["source"]
             self.assertEqual(source if isinstance(source, str) else source["path"], "./")
+            self.assertEqual(manifest["license"], "MIT")
             versions.add(manifest["version"])
             markets.add(market["name"])
         self.assertEqual(len(versions), 1)
@@ -97,6 +98,20 @@ class DistributionTests(unittest.TestCase):
                 self.assertTrue(resolved.exists(), f"{file}: {url}")
                 if file.parent.is_relative_to(SKILL):
                     self.assertTrue(resolved.is_relative_to(SKILL))
+
+    def test_distributed_license_and_guides(self):
+        self.assertEqual((ROOT / "LICENSE").read_bytes(), (SKILL / "LICENSE").read_bytes())
+        self.assertIn("license: MIT", (SKILL / "SKILL.md").read_text().split("---")[1])
+        refs = SKILL / "references"
+        rows = re.findall(r"^\| (\d\d) \| (.*)", (refs / "coverage.md").read_text(), re.M)
+        self.assertEqual([int(i) for i, _ in rows], list(range(1, 21)))
+        for number, row in rows:
+            self.assertIn(".md)", row, number)
+        sessions = set(re.findall(r"/videos/play/(wwdc\d{4}/\d+)/\)", (refs / "wwdc.md").read_text()))
+        readme = (ROOT / "README.md").read_text()
+        self.assertIn(f"{len(sessions)} WWDC sessions", readme)
+        self.assertIn(f"{len(list((SKILL / 'examples').glob('*.swift')))} Swift examples", readme)
+        self.assertIn(f"{len(refresh.SOURCES.read_text().splitlines())} Apple Developer pages", readme)
 
     def test_source_manifest(self):
         paths = refresh.SOURCES.read_text().splitlines()

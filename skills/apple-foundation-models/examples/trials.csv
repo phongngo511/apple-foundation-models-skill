@@ -1,0 +1,8 @@
+variant,device,phase,status,input,cached,output,ttft_ms,decode_ms,total_ms,expert,judge
+baseline,example-phone,cold,ok,800,0,50,600,1000,1700,yes,yes
+baseline,example-phone,warm,ok,1000,800,50,200,1000,1300,yes,yes
+baseline,example-phone,warm,ok,1200,850,60,240,1200,1550,no,no
+baseline,example-phone,warm,ok,800,450,40,180,800,1100,yes,no
+baseline,example-phone,warm,ok,1000,900,50,150,1000,1270,no,no
+baseline,example-phone,warm,failed,,,,,,,,
+baseline,example-phone,restored,ok,1000,0,50,550,1000,1650,,

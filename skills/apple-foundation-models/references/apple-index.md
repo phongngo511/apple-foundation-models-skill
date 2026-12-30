@@ -1,12 +1,26 @@
 # Apple API index
 
-Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Search for the member name. Follow the link to check overloads and availability. An em dash means the page lists no introduction for that platform. Type availability alone cannot establish device eligibility or member availability.
+Generated from 76 Apple Developer pages with `python3 scripts/refresh.py`. Search for the member name. Follow the link to check overloads and availability. An em dash means the page lists no introduction for that platform. Type availability alone cannot establish device eligibility or member availability.
 
 ## Types and frameworks
 
 | Page | iOS | iPadOS | macOS | macCatalyst | visionOS | tvOS | watchOS |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Evaluations](https://developer.apple.com/documentation/evaluations) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ArgumentMatcher](https://developer.apple.com/documentation/evaluations/argumentmatcher) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [EvaluationContext](https://developer.apple.com/documentation/evaluations/evaluationcontext) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [EvaluationResult](https://developer.apple.com/documentation/evaluations/evaluationresult) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [EvaluationRunErrors](https://developer.apple.com/documentation/evaluations/evaluationrunerrors) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [Metric](https://developer.apple.com/documentation/evaluations/metric) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [MetricsAggregator](https://developer.apple.com/documentation/evaluations/metricsaggregator) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ModelJudgeEvaluator](https://developer.apple.com/documentation/evaluations/modeljudgeevaluator) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ModelJudgePrompt](https://developer.apple.com/documentation/evaluations/modeljudgeprompt) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ModelSample](https://developer.apple.com/documentation/evaluations/modelsample) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ModelSubject](https://developer.apple.com/documentation/evaluations/modelsubject) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ScoreDimension](https://developer.apple.com/documentation/evaluations/scoredimension) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ScoringMode](https://developer.apple.com/documentation/evaluations/scoringmode) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [ToolCallEvaluator](https://developer.apple.com/documentation/evaluations/toolcallevaluator) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
+| [TrajectoryExpectation](https://developer.apple.com/documentation/evaluations/trajectoryexpectation) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
 | [Foundation Models](https://developer.apple.com/documentation/foundationmodels) | — | — | — | — | — | — | — |
 | [Attachment](https://developer.apple.com/documentation/foundationmodels/attachment) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [ContextOptions](https://developer.apple.com/documentation/foundationmodels/contextoptions) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
@@ -14,6 +28,7 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 | [DynamicInstructions](https://developer.apple.com/documentation/foundationmodels/dynamicinstructions) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [Generable](https://developer.apple.com/documentation/foundationmodels/generable) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [GeneratedContent](https://developer.apple.com/documentation/foundationmodels/generatedcontent) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
+| [GenerationGuide](https://developer.apple.com/documentation/foundationmodels/generationguide) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [GenerationOptions](https://developer.apple.com/documentation/foundationmodels/generationoptions) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [GenerationSchema](https://developer.apple.com/documentation/foundationmodels/generationschema) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [Instructions](https://developer.apple.com/documentation/foundationmodels/instructions) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
@@ -21,24 +36,37 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 | [LanguageModelCapabilities](https://developer.apple.com/documentation/foundationmodels/languagemodelcapabilities) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [LanguageModelError](https://developer.apple.com/documentation/foundationmodels/languagemodelerror) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [LanguageModelExecutor](https://developer.apple.com/documentation/foundationmodels/languagemodelexecutor) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
+| [LanguageModelFeedback](https://developer.apple.com/documentation/foundationmodels/languagemodelfeedback) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [LanguageModelSession](https://developer.apple.com/documentation/foundationmodels/languagemodelsession) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [LanguageModelSession.DynamicProfile](https://developer.apple.com/documentation/foundationmodels/languagemodelsession/dynamicprofile) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
+| [LanguageModelSession.DynamicProfileModifier](https://developer.apple.com/documentation/foundationmodels/languagemodelsession/dynamicprofilemodifier) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
+| [LanguageModelSession.Error](https://developer.apple.com/documentation/foundationmodels/languagemodelsession/error) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [LanguageModelSession.Profile](https://developer.apple.com/documentation/foundationmodels/languagemodelsession/profile) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [LanguageModelSession.ResponseStream](https://developer.apple.com/documentation/foundationmodels/languagemodelsession/responsestream) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
+| [LanguageModelSession.SessionProperty](https://developer.apple.com/documentation/foundationmodels/languagemodelsession/sessionproperty) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [LanguageModelSession.Usage](https://developer.apple.com/documentation/foundationmodels/languagemodelsession/usage-swift.struct) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [PrivateCloudComputeLanguageModel](https://developer.apple.com/documentation/foundationmodels/privatecloudcomputelanguagemodel) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | 27.0 |
 | [Prompt](https://developer.apple.com/documentation/foundationmodels/prompt) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [SessionPropertyValues](https://developer.apple.com/documentation/foundationmodels/sessionpropertyvalues) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [SystemLanguageModel](https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | — | — |
+| [SystemLanguageModel.Availability](https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/availability-swift.enum) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | — | — |
+| [SystemLanguageModel.Guardrails](https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/guardrails) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | — | — |
+| [SystemLanguageModel.Variant](https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/variant-swift.struct) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | — | — |
 | [Tool](https://developer.apple.com/documentation/foundationmodels/tool) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
 | [Transcript](https://developer.apple.com/documentation/foundationmodels/transcript) | 26.0 | 26.0 | 26.0 | 26.0 | 26.0 | 27.0 | 27.0 |
+| [Transcript.HistoryView](https://developer.apple.com/documentation/foundationmodels/transcript/historyview) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 | [TranscriptErrorHandlingPolicy](https://developer.apple.com/documentation/foundationmodels/transcripterrorhandlingpolicy) | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 | 27.0 |
 
 ## Articles
 
+- [designing effective evaluations](https://developer.apple.com/documentation/evaluations/designing-effective-evaluations)
+- [designing effective model judges](https://developer.apple.com/documentation/evaluations/designing-effective-model-judges)
 - [designing evaluation criteria](https://developer.apple.com/documentation/evaluations/designing-evaluation-criteria)
 - [designing evaluation datasets](https://developer.apple.com/documentation/evaluations/designing-evaluation-datasets)
 - [evaluating language model responses](https://developer.apple.com/documentation/evaluations/evaluating-language-model-responses)
+- [evaluating tool calling behavior](https://developer.apple.com/documentation/evaluations/evaluating-tool-calling-behavior)
+- [generating synthetic evaluation datasets](https://developer.apple.com/documentation/evaluations/generating-synthetic-evaluation-datasets)
+- [scoring with model as judge evaluators](https://developer.apple.com/documentation/evaluations/scoring-with-model-as-judge-evaluators)
 - [adding server side intelligence with private cloud compute](https://developer.apple.com/documentation/foundationmodels/adding-server-side-intelligence-with-private-cloud-compute)
 - [analyzing images with multimodal prompting](https://developer.apple.com/documentation/foundationmodels/analyzing-images-with-multimodal-prompting)
 - [analyzing the runtime performance of your foundation models app](https://developer.apple.com/documentation/foundationmodels/analyzing-the-runtime-performance-of-your-foundation-models-app)
@@ -94,6 +122,213 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 - [`Evaluations/scoring-with-model-as-judge-evaluators`](https://developer.apple.com/documentation/Evaluations/scoring-with-model-as-judge-evaluators)
 - [`Evaluations/ToolCallEvaluator`](https://developer.apple.com/documentation/Evaluations/ToolCallEvaluator)
 - [`Evaluations/TrajectoryExpectation`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation)
+
+### ArgumentMatcher
+
+- [`Evaluations/ArgumentMatcher/contains(argumentName:substring:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/contains%28argumentName:substring:%29)
+- [`Evaluations/ArgumentMatcher/ConvertibleFromGeneratedContent-Implementations`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/ConvertibleFromGeneratedContent-Implementations)
+- [`Evaluations/ArgumentMatcher/encode(to:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/encode%28to:%29)
+- [`Evaluations/ArgumentMatcher/exact(argumentName:value:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/exact%28argumentName:value:%29)
+- [`Evaluations/ArgumentMatcher/generatedContent`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/generatedContent)
+- [`Evaluations/ArgumentMatcher/generationSchema`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/generationSchema)
+- [`Evaluations/ArgumentMatcher/hasPrefix(argumentName:prefix:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/hasPrefix%28argumentName:prefix:%29)
+- [`Evaluations/ArgumentMatcher/hasSuffix(argumentName:suffix:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/hasSuffix%28argumentName:suffix:%29)
+- [`Evaluations/ArgumentMatcher/init(from:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/init%28from:%29)
+- [`Evaluations/ArgumentMatcher/keyOnly(argumentName:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/keyOnly%28argumentName:%29)
+- [`Evaluations/ArgumentMatcher/naturalLanguage(argumentName:criteria:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/naturalLanguage%28argumentName:criteria:%29)
+- [`Evaluations/ArgumentMatcher/oneOf(argumentName:allowedValues:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/oneOf%28argumentName:allowedValues:%29)
+- [`Evaluations/ArgumentMatcher/PartiallyGenerated`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/PartiallyGenerated)
+- [`Evaluations/ArgumentMatcher/pattern(argumentName:regex:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/pattern%28argumentName:regex:%29)
+- [`Evaluations/ArgumentMatcher/range(argumentName:minimum:maximum:)`](https://developer.apple.com/documentation/Evaluations/ArgumentMatcher/range%28argumentName:minimum:maximum:%29)
+- [`Evaluations/ArgumentValue`](https://developer.apple.com/documentation/Evaluations/ArgumentValue)
+- [`Evaluations/StructuredValue`](https://developer.apple.com/documentation/Evaluations/StructuredValue)
+- [`FoundationModels/ConvertibleFromGeneratedContent`](https://developer.apple.com/documentation/FoundationModels/ConvertibleFromGeneratedContent)
+- [`FoundationModels/ConvertibleToGeneratedContent`](https://developer.apple.com/documentation/FoundationModels/ConvertibleToGeneratedContent)
+- [`FoundationModels/Generable`](https://developer.apple.com/documentation/FoundationModels/Generable)
+- [`FoundationModels/InstructionsRepresentable`](https://developer.apple.com/documentation/FoundationModels/InstructionsRepresentable)
+- [`FoundationModels/PromptRepresentable`](https://developer.apple.com/documentation/FoundationModels/PromptRepresentable)
+
+### EvaluationContext
+
+- [`Evaluations/EvaluationContext/current`](https://developer.apple.com/documentation/Evaluations/EvaluationContext/current)
+- [`Evaluations/EvaluationContext/result`](https://developer.apple.com/documentation/Evaluations/EvaluationContext/result)
+
+### EvaluationResult
+
+- [`Evaluations/EvaluationResult/aggregateValue(_:)`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/aggregateValue%28_:%29)
+- [`Evaluations/EvaluationResult/DataFrameKind`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/DataFrameKind)
+- [`Evaluations/EvaluationResult/detailed`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/detailed)
+- [`Evaluations/EvaluationResult/duration`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/duration)
+- [`Evaluations/EvaluationResult/endTime`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/endTime)
+- [`Evaluations/EvaluationResult/errors`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/errors)
+- [`Evaluations/EvaluationResult/evaluationID`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/evaluationID)
+- [`Evaluations/EvaluationResult/evaluationInfo`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/evaluationInfo)
+- [`Evaluations/EvaluationResult/groupedSummary`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/groupedSummary)
+- [`Evaluations/EvaluationResult/init(jsonData:)`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/init%28jsonData:%29)
+- [`Evaluations/EvaluationResult/jsonData(includeReportMetadata:includeTranscripts:jsonOptions:)`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/jsonData%28includeReportMetadata:includeTranscripts:jsonOptions:%29)
+- [`Evaluations/EvaluationResult/jsonRepresentableDataFrame(of:)`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/jsonRepresentableDataFrame%28of:%29)
+- [`Evaluations/EvaluationResult/loadJSON(from:)`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/loadJSON%28from:%29)
+- [`Evaluations/EvaluationResult/loadJSONLines(from:)`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/loadJSONLines%28from:%29)
+- [`Evaluations/EvaluationResult/reportMetadata`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/reportMetadata)
+- [`Evaluations/EvaluationResult/resultID`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/resultID)
+- [`Evaluations/EvaluationResult/saveJSON(to:includeReportMetadata:includeTranscripts:)`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/saveJSON%28to:includeReportMetadata:includeTranscripts:%29)
+- [`Evaluations/EvaluationResult/startTime`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/startTime)
+- [`Evaluations/EvaluationResult/summary`](https://developer.apple.com/documentation/Evaluations/EvaluationResult/summary)
+
+### EvaluationRunErrors
+
+- [`Evaluations/EvaluationRunErrors/anyInferenceProduced`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/anyInferenceProduced)
+- [`Evaluations/EvaluationRunErrors/clean`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/clean)
+- [`Evaluations/EvaluationRunErrors/Decodable-Implementations`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/Decodable-Implementations)
+- [`Evaluations/EvaluationRunErrors/evaluatorFailureCount`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/evaluatorFailureCount)
+- [`Evaluations/EvaluationRunErrors/failingEvaluatorTypes`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/failingEvaluatorTypes)
+- [`Evaluations/EvaluationRunErrors/hasFailures`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/hasFailures)
+- [`Evaluations/EvaluationRunErrors/inferenceFailureCount`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/inferenceFailureCount)
+- [`Evaluations/EvaluationRunErrors/metricsNotFound`](https://developer.apple.com/documentation/Evaluations/EvaluationRunErrors/metricsNotFound)
+
+### Metric
+
+- [`Evaluations/Metric/CustomStringConvertible-Implementations`](https://developer.apple.com/documentation/Evaluations/Metric/CustomStringConvertible-Implementations)
+- [`Evaluations/Metric/description`](https://developer.apple.com/documentation/Evaluations/Metric/description)
+- [`Evaluations/Metric/doubleValue`](https://developer.apple.com/documentation/Evaluations/Metric/doubleValue)
+- [`Evaluations/Metric/failing(rationale:)`](https://developer.apple.com/documentation/Evaluations/Metric/failing%28rationale:%29)
+- [`Evaluations/Metric/foundEntitiesAllPass`](https://developer.apple.com/documentation/Evaluations/Metric/foundEntitiesAllPass)
+- [`Evaluations/Metric/foundEntitiesPass`](https://developer.apple.com/documentation/Evaluations/Metric/foundEntitiesPass)
+- [`Evaluations/Metric/foundEntitiesPercentagePass`](https://developer.apple.com/documentation/Evaluations/Metric/foundEntitiesPercentagePass)
+- [`Evaluations/Metric/ignore(rationale:)`](https://developer.apple.com/documentation/Evaluations/Metric/ignore%28rationale:%29)
+- [`Evaluations/Metric/init(_:description:)`](https://developer.apple.com/documentation/Evaluations/Metric/init%28_:description:%29)
+- [`Evaluations/Metric/intentsAllPass`](https://developer.apple.com/documentation/Evaluations/Metric/intentsAllPass)
+- [`Evaluations/Metric/intentsPass`](https://developer.apple.com/documentation/Evaluations/Metric/intentsPass)
+- [`Evaluations/Metric/intentsPercentagePass`](https://developer.apple.com/documentation/Evaluations/Metric/intentsPercentagePass)
+- [`Evaluations/Metric/metricDescription`](https://developer.apple.com/documentation/Evaluations/Metric/metricDescription)
+- [`Evaluations/Metric/name`](https://developer.apple.com/documentation/Evaluations/Metric/name)
+- [`Evaluations/Metric/onScreenEntitiesAllPass`](https://developer.apple.com/documentation/Evaluations/Metric/onScreenEntitiesAllPass)
+- [`Evaluations/Metric/onScreenEntitiesPass`](https://developer.apple.com/documentation/Evaluations/Metric/onScreenEntitiesPass)
+- [`Evaluations/Metric/onScreenEntitiesPercentagePass`](https://developer.apple.com/documentation/Evaluations/Metric/onScreenEntitiesPercentagePass)
+- [`Evaluations/Metric/passing(rationale:)`](https://developer.apple.com/documentation/Evaluations/Metric/passing%28rationale:%29)
+- [`Evaluations/Metric/rationale`](https://developer.apple.com/documentation/Evaluations/Metric/rationale)
+- [`Evaluations/Metric/scoring(_:rationale:)`](https://developer.apple.com/documentation/Evaluations/Metric/scoring%28_:rationale:%29)
+- [`Evaluations/Metric/siriResponseAllPass`](https://developer.apple.com/documentation/Evaluations/Metric/siriResponseAllPass)
+- [`Evaluations/Metric/siriResponsePass`](https://developer.apple.com/documentation/Evaluations/Metric/siriResponsePass)
+- [`Evaluations/Metric/siriResponsePercentagePass`](https://developer.apple.com/documentation/Evaluations/Metric/siriResponsePercentagePass)
+- [`Evaluations/Metric/skillsLoadedAllPass`](https://developer.apple.com/documentation/Evaluations/Metric/skillsLoadedAllPass)
+- [`Evaluations/Metric/skillsLoadedPass`](https://developer.apple.com/documentation/Evaluations/Metric/skillsLoadedPass)
+- [`Evaluations/Metric/toolsAllPass`](https://developer.apple.com/documentation/Evaluations/Metric/toolsAllPass)
+- [`Evaluations/Metric/toolsPercentagePass`](https://developer.apple.com/documentation/Evaluations/Metric/toolsPercentagePass)
+- [`Evaluations/Metric/Value-swift.enum`](https://developer.apple.com/documentation/Evaluations/Metric/Value-swift.enum)
+- [`Evaluations/Metric/value-swift.property`](https://developer.apple.com/documentation/Evaluations/Metric/value-swift.property)
+
+### MetricsAggregator
+
+- [`Evaluations/AggregateMetric`](https://developer.apple.com/documentation/Evaluations/AggregateMetric)
+- [`Evaluations/AggregationOperation`](https://developer.apple.com/documentation/Evaluations/AggregationOperation)
+- [`Evaluations/MetricsAggregator/computeMaximum(of:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/computeMaximum%28of:%29)
+- [`Evaluations/MetricsAggregator/computeMean(of:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/computeMean%28of:%29)
+- [`Evaluations/MetricsAggregator/computeMedian(of:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/computeMedian%28of:%29)
+- [`Evaluations/MetricsAggregator/computeMinimum(of:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/computeMinimum%28of:%29)
+- [`Evaluations/MetricsAggregator/computeMode(of:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/computeMode%28of:%29)
+- [`Evaluations/MetricsAggregator/computeStandardDeviation(of:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/computeStandardDeviation%28of:%29)
+- [`Evaluations/MetricsAggregator/computeVariance(of:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/computeVariance%28of:%29)
+- [`Evaluations/MetricsAggregator/custom(of:label:_:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/custom%28of:label:_:%29)
+- [`Evaluations/MetricsAggregator/Group`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/Group)
+- [`Evaluations/MetricsAggregator/group(_:_:)`](https://developer.apple.com/documentation/Evaluations/MetricsAggregator/group%28_:_:%29)
+
+### ModelJudgeEvaluator
+
+- [`Evaluations/EvaluatorProtocol`](https://developer.apple.com/documentation/Evaluations/EvaluatorProtocol)
+- [`Evaluations/ModelJudgeError`](https://developer.apple.com/documentation/Evaluations/ModelJudgeError)
+- [`Evaluations/ModelJudgeEvaluator/defaultInstructions`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/defaultInstructions)
+- [`Evaluations/ModelJudgeEvaluator/dimensions`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/dimensions)
+- [`Evaluations/ModelJudgeEvaluator/init(_:scale:judge:scoringMode:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/init%28_:scale:judge:scoringMode:%29)
+- [`Evaluations/ModelJudgeEvaluator/init(_:scale:judge:scoringMode:prompt:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/init%28_:scale:judge:scoringMode:prompt:%29)
+- [`Evaluations/ModelJudgeEvaluator/init(judge:dimensions:scoringMode:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/init%28judge:dimensions:scoringMode:%29)
+- [`Evaluations/ModelJudgeEvaluator/init(judge:dimensions:scoringMode:prompt:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/init%28judge:dimensions:scoringMode:prompt:%29)
+- [`Evaluations/ModelJudgeEvaluator/judgePrompt(for:output:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/judgePrompt%28for:output:%29)
+- [`Evaluations/ModelJudgeEvaluator/pairwise(_:scale:judge:scoringMode:evaluationTarget:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/pairwise%28_:scale:judge:scoringMode:evaluationTarget:%29)
+- [`Evaluations/ModelJudgeEvaluator/pairwise(judge:dimensions:scoringMode:evaluationTarget:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/pairwise%28judge:dimensions:scoringMode:evaluationTarget:%29)
+- [`Evaluations/ModelJudgeEvaluator/scoringMode`](https://developer.apple.com/documentation/Evaluations/ModelJudgeEvaluator/scoringMode)
+- [`Evaluations/ScoringMode`](https://developer.apple.com/documentation/Evaluations/ScoringMode)
+
+### ModelJudgePrompt
+
+- [`Evaluations/ModelJudgePrompt/defaultInstructions`](https://developer.apple.com/documentation/Evaluations/ModelJudgePrompt/defaultInstructions)
+- [`Evaluations/ModelJudgePrompt/evaluationTarget`](https://developer.apple.com/documentation/Evaluations/ModelJudgePrompt/evaluationTarget)
+- [`Evaluations/ModelJudgePrompt/init(instructions:evaluationTarget:reference:)`](https://developer.apple.com/documentation/Evaluations/ModelJudgePrompt/init%28instructions:evaluationTarget:reference:%29)
+- [`Evaluations/ModelJudgePrompt/instructions`](https://developer.apple.com/documentation/Evaluations/ModelJudgePrompt/instructions)
+- [`Evaluations/ModelJudgePrompt/reference`](https://developer.apple.com/documentation/Evaluations/ModelJudgePrompt/reference)
+
+### ModelSample
+
+- [`Evaluations/ModelSample/expectations`](https://developer.apple.com/documentation/Evaluations/ModelSample/expectations)
+- [`Evaluations/ModelSample/expected`](https://developer.apple.com/documentation/Evaluations/ModelSample/expected)
+- [`Evaluations/ModelSample/generationSchema`](https://developer.apple.com/documentation/Evaluations/ModelSample/generationSchema)
+- [`Evaluations/ModelSample/init(input:expected:expectations:)`](https://developer.apple.com/documentation/Evaluations/ModelSample/init%28input:expected:expectations:%29)
+- [`Evaluations/ModelSample/init(prompt:expected:instructions:generationSchema:expectations:)-7daed`](https://developer.apple.com/documentation/Evaluations/ModelSample/init%28prompt:expected:instructions:generationSchema:expectations:%29-7daed)
+- [`Evaluations/ModelSample/init(prompt:expected:instructions:generationSchema:expectations:)-8mni`](https://developer.apple.com/documentation/Evaluations/ModelSample/init%28prompt:expected:instructions:generationSchema:expectations:%29-8mni)
+- [`Evaluations/ModelSample/input`](https://developer.apple.com/documentation/Evaluations/ModelSample/input)
+- [`Evaluations/ModelSample/instructions`](https://developer.apple.com/documentation/Evaluations/ModelSample/instructions)
+- [`Evaluations/ModelSample/instructionsDescription`](https://developer.apple.com/documentation/Evaluations/ModelSample/instructionsDescription)
+- [`Evaluations/ModelSample/output`](https://developer.apple.com/documentation/Evaluations/ModelSample/output)
+- [`Evaluations/ModelSample/prompt`](https://developer.apple.com/documentation/Evaluations/ModelSample/prompt)
+- [`Evaluations/ModelSample/promptDescription`](https://developer.apple.com/documentation/Evaluations/ModelSample/promptDescription)
+- [`Evaluations/ModelSampleInput`](https://developer.apple.com/documentation/Evaluations/ModelSampleInput)
+- [`Evaluations/ModelSampleOutput`](https://developer.apple.com/documentation/Evaluations/ModelSampleOutput)
+- [`Evaluations/ModelSampleProtocol`](https://developer.apple.com/documentation/Evaluations/ModelSampleProtocol)
+- [`Evaluations/SampleProtocol`](https://developer.apple.com/documentation/Evaluations/SampleProtocol)
+
+### ModelSubject
+
+- [`Evaluations/EvaluationError/missingTranscript(evaluatorType:)`](https://developer.apple.com/documentation/Evaluations/EvaluationError/missingTranscript%28evaluatorType:%29)
+- [`Evaluations/EvaluationSubject`](https://developer.apple.com/documentation/Evaluations/EvaluationSubject)
+- [`Evaluations/ModelSubject/init(value:transcript:)`](https://developer.apple.com/documentation/Evaluations/ModelSubject/init%28value:transcript:%29)
+- [`Evaluations/ModelSubject/toolCalls`](https://developer.apple.com/documentation/Evaluations/ModelSubject/toolCalls)
+- [`Evaluations/ModelSubject/transcript`](https://developer.apple.com/documentation/Evaluations/ModelSubject/transcript)
+- [`Evaluations/ModelSubject/value`](https://developer.apple.com/documentation/Evaluations/ModelSubject/value)
+- [`Evaluations/StructuredTranscript`](https://developer.apple.com/documentation/Evaluations/StructuredTranscript)
+
+### ScoreDimension
+
+- [`Evaluations/ScoreDimension/description`](https://developer.apple.com/documentation/Evaluations/ScoreDimension/description)
+- [`Evaluations/ScoreDimension/init(_:description:scale:)`](https://developer.apple.com/documentation/Evaluations/ScoreDimension/init%28_:description:scale:%29)
+- [`Evaluations/ScoreDimension/metric`](https://developer.apple.com/documentation/Evaluations/ScoreDimension/metric)
+- [`Evaluations/ScoreDimension/name`](https://developer.apple.com/documentation/Evaluations/ScoreDimension/name)
+- [`Evaluations/ScoreDimension/scale`](https://developer.apple.com/documentation/Evaluations/ScoreDimension/scale)
+- [`Evaluations/ScoreLevel`](https://developer.apple.com/documentation/Evaluations/ScoreLevel)
+- [`Evaluations/ScoringScale`](https://developer.apple.com/documentation/Evaluations/ScoringScale)
+
+### ScoringMode
+
+- [`Evaluations/ScoringMode/continuous`](https://developer.apple.com/documentation/Evaluations/ScoringMode/continuous)
+- [`Evaluations/ScoringMode/discrete`](https://developer.apple.com/documentation/Evaluations/ScoringMode/discrete)
+
+### ToolCallEvaluator
+
+- [`Evaluations/EvaluatorProtocol`](https://developer.apple.com/documentation/Evaluations/EvaluatorProtocol)
+- [`Evaluations/ToolCallEvaluator/allPass`](https://developer.apple.com/documentation/Evaluations/ToolCallEvaluator/allPass)
+- [`Evaluations/ToolCallEvaluator/init(allPass:percentagePass:)`](https://developer.apple.com/documentation/Evaluations/ToolCallEvaluator/init%28allPass:percentagePass:%29)
+- [`Evaluations/ToolCallEvaluator/init(allPass:percentagePass:argumentMatchModel:)`](https://developer.apple.com/documentation/Evaluations/ToolCallEvaluator/init%28allPass:percentagePass:argumentMatchModel:%29)
+- [`Evaluations/ToolCallEvaluator/metrics(subject:input:)`](https://developer.apple.com/documentation/Evaluations/ToolCallEvaluator/metrics%28subject:input:%29)
+- [`Evaluations/ToolCallEvaluator/percentagePass`](https://developer.apple.com/documentation/Evaluations/ToolCallEvaluator/percentagePass)
+
+### TrajectoryExpectation
+
+- [`Evaluations/ToolExpectation`](https://developer.apple.com/documentation/Evaluations/ToolExpectation)
+- [`Evaluations/TrajectoryExpectation/allowsAdditionalCalls`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/allowsAdditionalCalls)
+- [`Evaluations/TrajectoryExpectation/ConvertibleFromGeneratedContent-Implementations`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/ConvertibleFromGeneratedContent-Implementations)
+- [`Evaluations/TrajectoryExpectation/disallowed`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/disallowed)
+- [`Evaluations/TrajectoryExpectation/generatedContent`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/generatedContent)
+- [`Evaluations/TrajectoryExpectation/generationSchema`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/generationSchema)
+- [`Evaluations/TrajectoryExpectation/init(expected:arguments:)`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/init%28expected:arguments:%29)
+- [`Evaluations/TrajectoryExpectation/init(ordered:unordered:allowsAdditionalToolCalls:)`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/init%28ordered:unordered:allowsAdditionalToolCalls:%29)
+- [`Evaluations/TrajectoryExpectation/init(ordered:unordered:disallowed:)`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/init%28ordered:unordered:disallowed:%29)
+- [`Evaluations/TrajectoryExpectation/init(unordered:)`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/init%28unordered:%29)
+- [`Evaluations/TrajectoryExpectation/ordered`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/ordered)
+- [`Evaluations/TrajectoryExpectation/unordered`](https://developer.apple.com/documentation/Evaluations/TrajectoryExpectation/unordered)
+- [`FoundationModels/ConvertibleFromGeneratedContent`](https://developer.apple.com/documentation/FoundationModels/ConvertibleFromGeneratedContent)
+- [`FoundationModels/ConvertibleToGeneratedContent`](https://developer.apple.com/documentation/FoundationModels/ConvertibleToGeneratedContent)
+- [`FoundationModels/Generable`](https://developer.apple.com/documentation/FoundationModels/Generable)
+- [`FoundationModels/InstructionsRepresentable`](https://developer.apple.com/documentation/FoundationModels/InstructionsRepresentable)
+- [`FoundationModels/PromptRepresentable`](https://developer.apple.com/documentation/FoundationModels/PromptRepresentable)
 
 ### Foundation Models
 
@@ -236,6 +471,23 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 - [`FoundationModels/InstructionsRepresentable`](https://developer.apple.com/documentation/FoundationModels/InstructionsRepresentable)
 - [`FoundationModels/PromptRepresentable`](https://developer.apple.com/documentation/FoundationModels/PromptRepresentable)
 
+### GenerationGuide
+
+- [`FoundationModels/GenerationGuide/anyOf(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/anyOf%28_:%29)
+- [`FoundationModels/GenerationGuide/constant(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/constant%28_:%29)
+- [`FoundationModels/GenerationGuide/count(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/count%28_:%29)
+- [`FoundationModels/GenerationGuide/element(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/element%28_:%29)
+- [`FoundationModels/GenerationGuide/maximum(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/maximum%28_:%29)
+- [`FoundationModels/GenerationGuide/maximumCount(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/maximumCount%28_:%29)
+- [`FoundationModels/GenerationGuide/minimum(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/minimum%28_:%29)
+- [`FoundationModels/GenerationGuide/minimumCount(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/minimumCount%28_:%29)
+- [`FoundationModels/GenerationGuide/pattern(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/pattern%28_:%29)
+- [`FoundationModels/GenerationGuide/range(_:)`](https://developer.apple.com/documentation/FoundationModels/GenerationGuide/range%28_:%29)
+- [`FoundationModels/Guide(description:)`](https://developer.apple.com/documentation/FoundationModels/Guide%28description:%29)
+- [`FoundationModels/Guide(description:_:)`](https://developer.apple.com/documentation/FoundationModels/Guide%28description:_:%29)
+- [`FoundationModels/Guide(key:description:)`](https://developer.apple.com/documentation/FoundationModels/Guide%28key:description:%29)
+- [`FoundationModels/Guide(key:description:_:)`](https://developer.apple.com/documentation/FoundationModels/Guide%28key:description:_:%29)
+
 ### GenerationOptions
 
 - [`FoundationModels/GenerationOptions/init(sampling:temperature:maximumResponseTokens:)`](https://developer.apple.com/documentation/FoundationModels/GenerationOptions/init%28sampling:temperature:maximumResponseTokens:%29)
@@ -315,6 +567,11 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 - [`FoundationModels/LanguageModelExecutorGenerationRequest`](https://developer.apple.com/documentation/FoundationModels/LanguageModelExecutorGenerationRequest)
 - [`FoundationModels/PrivateCloudComputeLanguageModel/Executor`](https://developer.apple.com/documentation/FoundationModels/PrivateCloudComputeLanguageModel/Executor)
 - [`FoundationModels/SystemLanguageModel/Executor`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Executor)
+
+### LanguageModelFeedback
+
+- [`FoundationModels/LanguageModelFeedback/Issue`](https://developer.apple.com/documentation/FoundationModels/LanguageModelFeedback/Issue)
+- [`FoundationModels/LanguageModelFeedback/Sentiment`](https://developer.apple.com/documentation/FoundationModels/LanguageModelFeedback/Sentiment)
 
 ### LanguageModelSession
 
@@ -414,6 +671,19 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 - [`FoundationModels/LanguageModelSession/ModifiedDynamicProfile`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/ModifiedDynamicProfile)
 - [`FoundationModels/LanguageModelSession/Profile`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/Profile)
 
+### LanguageModelSession.DynamicProfileModifier
+
+- [`FoundationModels/LanguageModelSession/DynamicProfileModifier/Body`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/DynamicProfileModifier/Body)
+- [`FoundationModels/LanguageModelSession/DynamicProfileModifier/body(content:)`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/DynamicProfileModifier/body%28content:%29)
+- [`FoundationModels/LanguageModelSession/DynamicProfileModifier/Content`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/DynamicProfileModifier/Content)
+- [`FoundationModels/LanguageModelSession/DynamicProfileModifier/DynamicProfile`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/DynamicProfileModifier/DynamicProfile)
+- [`FoundationModels/LanguageModelSession/DynamicProfileModifier/SessionProperty`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/DynamicProfileModifier/SessionProperty)
+
+### LanguageModelSession.Error
+
+- [`FoundationModels/LanguageModelSession/Error/concurrentRequests`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/Error/concurrentRequests)
+- [`FoundationModels/LanguageModelSession/Error/transcriptMutationWhileResponding`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/Error/transcriptMutationWhileResponding)
+
 ### LanguageModelSession.Profile
 
 - [`FoundationModels/LanguageModelSession/DynamicProfile`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/DynamicProfile)
@@ -424,6 +694,14 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 - [`FoundationModels/LanguageModelSession/ResponseStream/AsyncSequence-Implementations`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/ResponseStream/AsyncSequence-Implementations)
 - [`FoundationModels/LanguageModelSession/ResponseStream/collect()`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/ResponseStream/collect%28%29)
 - [`FoundationModels/LanguageModelSession/ResponseStream/Snapshot`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/ResponseStream/Snapshot)
+
+### LanguageModelSession.SessionProperty
+
+- [`FoundationModels/LanguageModelSession/SessionProperty/init(_:)`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/SessionProperty/init%28_:%29)
+- [`FoundationModels/LanguageModelSession/SessionProperty/wrappedValue`](https://developer.apple.com/documentation/FoundationModels/LanguageModelSession/SessionProperty/wrappedValue)
+- [`FoundationModels/SessionPropertyEntry()`](https://developer.apple.com/documentation/FoundationModels/SessionPropertyEntry%28%29)
+- [`FoundationModels/SessionPropertyKey`](https://developer.apple.com/documentation/FoundationModels/SessionPropertyKey)
+- [`FoundationModels/SessionPropertyValues`](https://developer.apple.com/documentation/FoundationModels/SessionPropertyValues)
 
 ### LanguageModelSession.Usage
 
@@ -482,6 +760,24 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 - [`FoundationModels/SystemLanguageModel/variant-swift.property`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/variant-swift.property)
 - [`FoundationModels/SystemLanguageModel/Variant-swift.struct`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Variant-swift.struct)
 
+### SystemLanguageModel.Availability
+
+- [`FoundationModels/SystemLanguageModel/Availability-swift.enum/available`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Availability-swift.enum/available)
+- [`FoundationModels/SystemLanguageModel/Availability-swift.enum/unavailable(_:)`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Availability-swift.enum/unavailable%28_:%29)
+- [`FoundationModels/SystemLanguageModel/Availability-swift.enum/UnavailableReason`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Availability-swift.enum/UnavailableReason)
+
+### SystemLanguageModel.Guardrails
+
+- [`FoundationModels/LanguageModelError/guardrailViolation(_:)`](https://developer.apple.com/documentation/FoundationModels/LanguageModelError/guardrailViolation%28_:%29)
+- [`FoundationModels/SystemLanguageModel/Guardrails/default`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Guardrails/default)
+- [`FoundationModels/SystemLanguageModel/Guardrails/permissiveContentTransformations`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Guardrails/permissiveContentTransformations)
+
+### SystemLanguageModel.Variant
+
+- [`FoundationModels/SystemLanguageModel/Variant-swift.struct/core3`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Variant-swift.struct/core3)
+- [`FoundationModels/SystemLanguageModel/Variant-swift.struct/coreAdvanced3`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Variant-swift.struct/coreAdvanced3)
+- [`FoundationModels/SystemLanguageModel/Variant-swift.struct/displayName`](https://developer.apple.com/documentation/FoundationModels/SystemLanguageModel/Variant-swift.struct/displayName)
+
 ### Tool
 
 - [`FoundationModels/Tool/Arguments`](https://developer.apple.com/documentation/FoundationModels/Tool/Arguments)
@@ -520,6 +816,16 @@ Generated from 48 Apple Developer pages with `python3 scripts/refresh.py`. Searc
 - [`FoundationModels/Transcript/ToolCalls`](https://developer.apple.com/documentation/FoundationModels/Transcript/ToolCalls)
 - [`FoundationModels/Transcript/ToolDefinition`](https://developer.apple.com/documentation/FoundationModels/Transcript/ToolDefinition)
 - [`FoundationModels/Transcript/ToolOutput`](https://developer.apple.com/documentation/FoundationModels/Transcript/ToolOutput)
+
+### Transcript.HistoryView
+
+- [`FoundationModels/Transcript/HistoryView/append(_:)`](https://developer.apple.com/documentation/FoundationModels/Transcript/HistoryView/append%28_:%29)
+- [`FoundationModels/Transcript/HistoryView/append(contentsOf:)`](https://developer.apple.com/documentation/FoundationModels/Transcript/HistoryView/append%28contentsOf:%29)
+- [`FoundationModels/Transcript/HistoryView/Element`](https://developer.apple.com/documentation/FoundationModels/Transcript/HistoryView/Element)
+- [`FoundationModels/Transcript/HistoryView/ExpressibleByArrayLiteral-Implementations`](https://developer.apple.com/documentation/FoundationModels/Transcript/HistoryView/ExpressibleByArrayLiteral-Implementations)
+- [`FoundationModels/Transcript/HistoryView/MutableCollection-Implementations`](https://developer.apple.com/documentation/FoundationModels/Transcript/HistoryView/MutableCollection-Implementations)
+- [`FoundationModels/Transcript/HistoryView/subscript(_:)`](https://developer.apple.com/documentation/FoundationModels/Transcript/HistoryView/subscript%28_:%29)
+- [`FoundationModels/Transcript/HistoryView/SubSequence`](https://developer.apple.com/documentation/FoundationModels/Transcript/HistoryView/SubSequence)
 
 ### TranscriptErrorHandlingPolicy
 

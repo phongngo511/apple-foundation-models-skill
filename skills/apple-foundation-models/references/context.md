@@ -1,5 +1,7 @@
 # Context budgeting and token optimization
 
+Use the [cache and performance experiment](performance.md) to tell whether the new budget actually improves time to first token and end-to-end latency.
+
 ## Budget the whole interaction
 
 For each inference estimate the cost of the active instructions, tool definitions, schema, selected history, current prompt and attachments. Reserve room for the next tool result, output, any reasoning overhead and a measured margin. Count an entry once. In particular, a transcript may already contain the current prompt and prior tool results.

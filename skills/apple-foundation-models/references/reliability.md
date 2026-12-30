@@ -1,5 +1,7 @@
 # Security, privacy and product reliability
 
+Exercise the [injection, guardrail and cross-workspace tests](security.md) before adding tools or expanding what the feature can read.
+
 ## Trace the data before approving a feature
 
 Inventory user input, image metadata, embeddings, history, tool arguments, tool outputs, model destinations, crash reports, feedback and backups. For each one, identify the permitted recipient, retention period and deletion path. An on-device model can still trigger a network tool or write to a synced store. Verify the entire feature against its privacy promise.

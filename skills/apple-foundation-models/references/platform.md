@@ -26,4 +26,10 @@ Choose the language of the task explicitly. Check `supportsLocale(_:)`, use loca
 
 On supported versions inspect `variant` and `capabilities`. The system selects the installed on-device variant. Group regression results by model variant, OS build and locale, with an unknown group for new variants. Keep a working baseline while retesting prompts after a model change.
 
+## Migrate older projects
+
+The Xcode 27 SDK marks `SystemLanguageModel.Adapter` deprecated from 26.4 and obsoleted in 27 on iOS, macOS and visionOS. Audit adapter initializers and model assets before raising the deployment target. First replay the original task against the current default model. Compare a revised prompt, a grounded lookup or a separate specialized model on the same holdout. A custom [model provider](orchestration.md) owns its runtime and can have different data and distribution requirements.
+
+Use [language and locale tests](localization.md) for a feature with multilingual inputs. Start a new capability check after changing models, even in the same session.
+
 [Model availability](https://developer.apple.com/documentation/foundationmodels/detecting-available-apple-foundation-models) · [Languages](https://developer.apple.com/documentation/foundationmodels/supporting-languages-and-locales-with-foundation-models) · [Model updates](https://developer.apple.com/documentation/foundationmodels/updating-prompts-for-new-model-versions)

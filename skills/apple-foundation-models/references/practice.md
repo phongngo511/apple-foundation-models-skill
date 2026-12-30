@@ -14,3 +14,15 @@ Use these cases for a guided explanation, interview practice or an implementatio
 | 8. Release decision | Introduce a new prompt and evaluate across locales and OCR noise | Share paired differences, retained inventions, fallback outcomes and a trace of the largest regression. |
 
 For each case ask who owns the state, what evidence is sufficient, which failure stops the workflow, and how the user recovers.
+
+## Revision checklist
+
+- [ ] Explain one model request from trusted instructions to validated output. Identify who owns the session, what survives a turn and which paths can leave the device.
+- [ ] Demonstrate unavailable hardware, an unsupported locale and an oversized prompt without losing user input.
+- [ ] Show an empty lookup, an invalid argument and a duplicate call. Prove what the service actually did.
+- [ ] Switch workspaces while awaiting a tool. Check the prompt, UI, persistent store, caches and telemetry.
+- [ ] Present a held-out scorecard with denominators, disagreements, unscored rows and security failures.
+- [ ] Compare a cold, warm and restored trace. Name the bottleneck, change one variable and verify the quality tradeoff.
+- [ ] State what is verified on each target, what still requires hardware and how to disable a bad rollout.
+
+Return to the [20-topic map](coverage.md) for any item that needs a worked example.

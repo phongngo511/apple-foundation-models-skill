@@ -1,7 +1,7 @@
 {
   "name": "apple-foundation-models",
-  "version": "1.0.0",
-  "description": "Design, implement and evaluate Apple Foundation Models features in Swift, from a single on-device session to tool calling and multi-model workflows.",
+  "version": "1.1.0",
+  "description": "Build Apple Foundation Models features in Swift, from on-device prototypes to tested tools, grounded answers, privacy checks and performance traces.",
   "author": {
     "name": "phongngo511"
   },
@@ -19,12 +19,13 @@
   "interface": {
     "displayName": "Apple Foundation Models",
     "shortDescription": "Implement and evaluate Apple Foundation Models in Swift",
-    "longDescription": "Design, implement and evaluate Apple Foundation Models features in Swift, from a single on-device session to tool calling and multi-model workflows.",
+    "longDescription": "Build Apple Foundation Models features in Swift, from on-device prototypes to tested tools, grounded answers, privacy checks and performance traces.",
     "category": "Developer Tools",
     "defaultPrompt": [
-      "Review a Foundation Models integration",
-      "Debug a tool loop",
-      "Plan an on-device evaluation"
+      "Add a local document assistant to this Swift app and test its evidence and fallback paths",
+      "Audit tool access when a user changes workspaces",
+      "Measure prompt quality and cache reuse"
     ]
-  }
+  },
+  "license": "MIT"
 }

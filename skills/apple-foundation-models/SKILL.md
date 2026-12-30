@@ -1,17 +1,24 @@
 ---
 name: apple-foundation-models
-description: Build, review, debug and evaluate Swift features that use Apple’s FoundationModels framework or Evaluations. Use for LanguageModelSession, guided generation, tool calling, dynamic profiles, local or Private Cloud Compute routing, document retrieval, context limits, Instruments traces and model regressions on Apple platforms.
+description: Implement, review, debug and evaluate Apple Foundation Models features in Swift apps for iOS, macOS and other Apple platforms. Use for on-device inference, LanguageModelSession, prompts, RAG, tool calling, dynamic profiles, guardrails, localization, model judges, Instruments and token caching.
+license: MIT
 ---
 
 # Apple Foundation Models
 
-Start with the feature's contract. What evidence may the model see, what should it produce, what happens if it cannot run, and which code owns the decision? For an explanation, trace one request through those boundaries. For a change, inspect the project's SDK, minimum OS, isolation defaults, tests and existing data access path first.
+## Choose the task
+
+- **Build or extend a feature** — Follow the [app workflow](references/workflow.md). Inspect the app first. Define the output, allowed data, route and fallback. Build a complete narrow path, test it with synthetic cases, then measure quality and performance. Deliver the requested code and report the checks.
+- **Debug** — Reproduce one failure with sanitized input. Follow the [trace walkthrough](references/diagnostics.md) and isolate the first wrong step. Change one factor and retest.
+- **Review** — Follow input and generated data through the [security review](references/security.md). Check implementation against user expectations and deployment targets. Prioritize concrete issues with file locations and a test.
+- **Evaluate or optimize** — Freeze a baseline and choose measurable outcomes before tuning. Use [evaluation](references/evaluation.md), [judge calibration](references/judging.md) or the [performance lab](references/performance.md).
+- **Learn or explain** — Trace a single request with the [architecture and 20-topic map](references/coverage.md). Use [practice cases](references/practice.md) when exercises help.
 
 ## Pick the smallest relevant guide
 
 | Task | Read | Working material |
 | --- | --- | --- |
-| Pick an API, OS or model, handle device and language availability | [Platform and inference](references/platform.md) | [Apple API index](references/apple-index.md) |
+| Pick an API, OS or model, handle device and language availability | [Platform](references/platform.md) · [Localization](references/localization.md) | [Apple API index](references/apple-index.md) |
 | Create, reuse, restore or discard a conversation | [Sessions and transcripts](references/sessions.md) | [Cancellation example](examples/Stream.swift) |
 | Prompt, constrain output, validate evidence, handle decoding | [Generation](references/generation.md) | [Typed extraction](examples/Extract.swift) |
 | Stream previews, integrate SwiftUI, App Intents or persistence | [Isolation and app state](references/integration.md) | [Streaming example](examples/Stream.swift) |
@@ -21,10 +28,10 @@ Start with the feature's contract. What evidence may the model see, what should 
 | Choose a provider, orchestrate stages or isolate a specialist | [Models and orchestration](references/orchestration.md) | [Profiles](references/profiles.md) |
 | Ground an answer, add RAG, scan documents, understand images or classify | [Retrieval and inputs](references/retrieval.md) | [Lexical baseline](examples/Evidence.swift) |
 | Protect data, review changes, recover from failures | [Privacy and reliability](references/reliability.md) | [Tools](references/tools.md) |
-| Test a probabilistic feature or compare releases | [Evaluation](references/evaluation.md) | [Swift evaluation](examples/LoanEvaluation.swift) |
-| Investigate wrong answers, loops, latency or energy | [Debugging and performance](references/diagnostics.md) | [Practice cases](references/practice.md) |
+| Test a probabilistic feature or compare releases | [Evaluation](references/evaluation.md) | [Metrics](examples/LoanEvaluation.swift) · [Judge](examples/JudgeEvaluation.swift) · [Tool path](examples/ShelfEvaluation.swift) |
+| Investigate wrong answers, loops, latency or energy | [Debugging and performance](references/diagnostics.md) | [Measurement script](scripts/measure.py) |
 
-Open only the relevant pages. Search the long index by symbol. Resolve names and availability against the target SDK and Apple's linked member pages. Distinguish framework behavior, package APIs and application patterns. If the local SDK cannot compile a requested path, say which part remains unverified.
+Open only the relevant pages. Search the long index by symbol. Use [WWDC chapters](references/wwdc.md) for focused demonstrations. Resolve names and availability against the target SDK and Apple's linked member pages. Distinguish framework behavior, package APIs and application patterns. If the local SDK cannot compile a requested path, say which part remains unverified.
 
 ## While working
 

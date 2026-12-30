@@ -1,5 +1,7 @@
 # Testing probabilistic software
 
+For a worked scorecard with tool trajectories, score dimensions, model judges and human calibration, follow [the scoring lab](judging.md). Pair quality with the [device measurements](performance.md) for the same build.
+
 ## Separate four questions
 
 | Question | Test setup | Evidence |

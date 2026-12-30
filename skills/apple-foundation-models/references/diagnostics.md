@@ -7,6 +7,22 @@
 3. Follow the **Session** lane to **Request**. Inspect **Instructions** for the active configuration. Compare **Model Loading**, **Model Inference** and **Tool** intervals. One request may contain multiple inference intervals. Review the call graph and the order of profile transitions using redacted app events.
 4. Record time to first token and first usable UI separately. Include validation and rendering in end-to-end latency. Compare consumed, cached and generated tokens. For a custom provider, supplement missing counters with the adapter's measurements.
 
+## Walkthrough — the shelf lookup repeats
+
+**Fixture** — In a development target on OS 27, use [Profiles.swift](../examples/Profiles.swift) and [CatalogueTool.swift](../examples/CatalogueTool.swift). For BK123, return ZQ79 from an in-memory service. Use a fresh session for each trial. The expected path has one request, an inference proposing `lookupShelf`, exactly one successful service call, a tool result, then an answer-only inference. Treat this as an expected trace to verify on your hardware.
+
+1. **Establish a control.** Run `shelfSession(for: "BK123")` with the stub. Ask which shelf holds BK123. Count attempts at tool entry and accepted calls at the service independently. Record whether the final answer includes ZQ79. Leave the one-call budget in place throughout.
+2. **Create the failing case.** In a temporary test variant, omit the `onToolOutput` state change. A required lookup can be proposed again. The second attempt should be stopped by the shared budget. Inspect the actual outcome even if the model returns a different failure.
+3. **Record.** Select the development scheme, choose **Product → Profile → Foundation Models** and click **Record**. The trace can contain prompts, data and outputs. Use only synthetic inputs, restrict access to the trace and stop after one reproduction. Record the control separately.
+4. **Find the request.** Drag over the failure interval. In the detail tree expand the session and request. Select the first inference, inspect the instructions, tool definitions and prompt, then compare the returned call, arguments and tool output to the stub. The inspector shows details for the selected item. Use the Info column to locate errors.
+5. **Find the first divergence.** The Instructions lane spans the life of a configuration. In the failing case look for the lookup configuration remaining active after the first output. In the control, inspect the next inference for the answer-only instructions. In the WWDC26 interface yellow represents input processing and orange represents generation. A long tool interval points to a different problem than repeated inference.
+6. **Distinguish failures.** Missing tool definition on the first inference suggests a registration or active-profile problem. A tool that ran but threw may never trigger the output hook. If the state changed correctly, check options on the request for a conflicting override. If the service ran once but the transcript looks empty, check error handling and the trace before assuming the call never happened.
+7. **Fix and replay.** Restore the transition and remove the conflicting option if present. Keep the service budget. Try an unknown book and a thrown service error, then run [ShelfEvaluation.swift](../examples/ShelfEvaluation.swift) to test tool selection independently of the dynamic handoff. Add a separate assertion on the profile's `didReceiveShelfOutput` and the service count. Compare both traces with the original expected path.
+
+For OS 26, use a static tool session or call the known Swift lookup first and pass the verified result to a second, tool-free session. Trace those boundaries with app signposts. Do not expect OS 27 profile events there.
+
+[Recording at 5:02](https://developer.apple.com/videos/play/wwdc2026/243/?time=302) · [Timeline and tree at 6:04](https://developer.apple.com/videos/play/wwdc2026/243/?time=364) · [Compare cold, warm and restored sessions](performance.md)
+
 ## Triage by symptom
 
 | Symptom | First check | Experiment |
